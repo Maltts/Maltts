@@ -14,8 +14,6 @@
 ### 🧰 [网课工具箱](https://github.com/Maltts/online-course-toolkit)
 雨课堂倍速 + 智慧树助手，两个自用小工具合并维护。
 
-### ♟️ [tiny-checkers](https://github.com/Maltts/tiny-checkers)
-Python 跳棋小游戏。
 
 ## 正在做的事
 
